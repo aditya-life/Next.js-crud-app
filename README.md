@@ -29,15 +29,19 @@ A simple **Next.js CRUD app** to **Read, Update, and Delete** data using [JSONPl
    git clone https://github.com/your-username/nextjs-crud-app.git
 
 1. Navigate to the project folder
+    ```bash
     cd nextjs-crud-app
 
 2. Install dependencies
+    ```bash
     npm install
 
 3. Run the development server
+    ```bash
     npm run dev
 
 4. Open in your browser
+    ```bash
     Go to http://localhost:3000 to view the app
 
 Notes
