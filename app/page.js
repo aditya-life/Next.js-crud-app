@@ -1,11 +1,16 @@
-import UsersList from "@/components/UsersList";
-
+import Link from 'next/link';
 
 export default function Home() {
   return (
-    <>
-      <h2 className="text-xl font-bold">All Users</h2>
-      <UsersList />
-    </>
+    <div className="flex flex-col items-center justify-center min-h-screen bg-gray-100">
+      <h1 className="text-3xl font-bold mb-4">Welcome to Next.js CRUD App</h1>
+      <p className="text-lg mb-6">This is the home page of CRUD application.</p>
+      <Link
+        href="/users"
+        className="px-6 py-3 bg-blue-500 text-white rounded-lg hover:bg-blue-600 transition"
+      >
+        Go to All Users
+      </Link>
+    </div>
   );
 }
