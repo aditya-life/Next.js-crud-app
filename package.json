@@ -1,6 +1,7 @@
 {
-  "name": "crud-assignment",
-  "version": "0.1.0",
+  "name": "nextjs-crud-app",
+  "version": "1.0.0",
+  "description": "Modern CRUD application built with Next.js 16 App Router, React 19 Server & Client Components, and Tailwind CSS.",
   "private": true,
   "scripts": {
     "dev": "next dev",
